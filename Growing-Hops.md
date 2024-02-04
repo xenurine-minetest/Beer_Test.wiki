@@ -23,19 +23,21 @@ To build the support you need;
 * Water
 * Hop Seeds 
 
-1. Create a 1x6 water channel and with the hoe create a 1x6 strip of farming soil.
+### Building Support
+
+Create a 1x6 water channel and with the hoe create a 1x6 strip of farming soil.
 
 ![step1](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/8e51370a-4acf-420d-9b86-f9787f866290)
 
-2. Over the farming soil build two fence stacks 4 blocks high, with **rope fence** on the top.
+Over the farming soil build two fence stacks 4 blocks high, with **rope fence** on the top.
 
 ![step 2](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/f78259ce-6d0e-4d29-90d7-1c8db71e5d05)
 
-3. Between the two fence ropes place **Growing Support rope**
+Between the two fence ropes place **Growing Support rope**
 
 ![step 3](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/cff85bda-6760-48b2-baeb-fb44a8939a1e)
 
-4. under the **Growing Support rope** place 3 **Growing Rope**
+under the **Growing Support rope** place 3 **Growing Rope**
 
 ![step 4](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/02830dad-2094-41cc-bbfd-489136f39094)
 
