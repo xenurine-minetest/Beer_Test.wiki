@@ -41,3 +41,30 @@ _The craft to get the 3 types of malt grain._
 Get the freshly picked hops and place them under a block. When you have done this allow for the hops to dry out. when the hops dry out they are 2 stages. In order to make the beer the hops need to be in there last stage of drying. when the hops become a brown / green colour you know that they will be ready.
 
 ![](https://bitbucket-assetroot.s3.amazonaws.com/repository/jRgarM/3128012173-screenshot_3395404537.png?AWSAccessKeyId=ASIA6KOSE3BNNPMBSODZ&Signature=6LnOIZdrS9w09PgsrBBjTtpZrFo%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEMn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIQDYJkx2H2tS62uwUEazg1X0r5SQFM7ExKDZdcNgqnuK0gIgE9TTArAnrxRMDh9MrzlVTb5zG%2BAwWNAf%2BZjsF7os6%2FUqsAIIkv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw5ODQ1MjUxMDExNDYiDKKyGtC%2BixStuAs8uiqEAstDE1Liw1n8vyVYQ4kNPC5nAyfKg4hiqYM1kzT7sNv719YqCIVZ6ri1E%2BBQCWu6%2BwADCyQlVpix1bwusqt%2FXjQNAYWxMO5ql2YCVRHoW5HLmWbXDJVUb21u%2B6HnflunWduIEa4zoNCxoOAotFbzhzBtpAAF4p0%2BQpIlpdiUVRIkCJqOtt9aKfjc%2FzOfftwqUTfeQXiQ5CocJhFDn6yVq53En8zFTzzlteZynUk1GeXeQ7mxqNeTezy0djRV0OuoxaDi%2B8YWR2mDa4f%2FyneFc5aFEMVRNmu5y6kvuD%2FNO74jhZ1aM9UFWzhMjy%2B%2FlCxtAoiJACXrrBJP3t9QbbjBNoqA0y4tMLv3%2Fq0GOp0Boo33Ho3ISRF9U2ZPfsaIHVR28JBxE2odirEy41S%2BUblJ42hRmLciv8tQFmnC09lgm2jCaS0B1PKziITMtUrsmpka%2FvS4PBHFR8SeyCpPbbPjlOY543PJN%2BYcCwf%2BWotVXYgf%2FWlQ6rTr%2FUdkHgNR3MgSJu1KUkTAVVtEDVHYLoq1vKrUjtamyco6T7v%2BSEn%2BRn7ab9K6v8UjEJicAg%3D%3D&Expires=1707067324)
+
+_The hops to the right (next to the normal ones) are the hops in there dried state._
+
+## Step 4 making your first barrel
+
+Before you need to make the beer barrel you will need beer grain. To make this you will need to put 3 died hops along the top with the three types of beer grain along the bottom. (Don't worry which order you put them in, since its a shapeless craft).
+
+![](https://bitbucket-assetroot.s3.amazonaws.com/repository/jRgarM/1088708216-beer_grain.png?AWSAccessKeyId=ASIA6KOSE3BNN7ZXSIIK&Signature=cHQNJ3TSoDQnVRV%2FJYLpwTfh0qU%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEMn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIH4gSkm9gVnIYqk%2BU60wS3HAP6QUP2e3m4I6OTraIjJdAiEA1l3j8hrru1gf4OF3Jix79DZjyTQdQdy%2BNPQx4nJqkVcqsAIIkv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw5ODQ1MjUxMDExNDYiDIq8k0KbyXCimbZM2CqEAnmeRPsaQhXLJ0lSr9ZfBGcLhFPQACiZXVQv0RuZSl0Iyt1KNCElzqItO3ARLtxfCc6LxOlPYtjxNfC4fxCYDwTo5ZsifCoEYst5xXcxiFHtZ%2FHZW%2FuinnBQ79G2D47mFg2ZtWQvibAGySnNLl%2FJrlTFbpf9Rb0BjZ2tLI7pBoaY6ETX%2BQ6XJ0tkkFkKG3otmsJ6opNQTmQm2vpY58MroCT7hXK%2Fr6G30XIqnWT4jwSUVHMubYflpRYIWEegbNOse%2FIfxl6WG5l6tDFPc7F0Kf2lYCIoBhgvIIqnvx0QVrwimmN1O5%2FhO0RH%2FOqlmRDwtXjFMdVP%2BIw61TA6J24bEINwUVlYMLWB%2F60GOp0BSwbdvqTXCUS95CVp4BM7sx1WCmmdZoggLSdeJP31HhitTFS%2FTn%2F9hRoCbvewJ%2FHUb5ax9MhIMi3EZeeBBIMq3RLUlzuCKRoCSanzmea%2BqhrWexnMp1Mn50KoHWyJSilfXvikx1kTuxjnIIl2YiHyu7WSpr6uaWiW7qCD74k16CtLgjbETktMxYTcsf4yN%2BUMuhCPrp2VG1siz9rDeA%3D%3D&Expires=1707067325)
+_The craft For Beer Grain_
+
+When you get the beer grain from the craft equip that item and hit it agents the empty barrel. when you do this the barrel should become a beer barrel. To start the brewing place a wooden block upon the barrel to start the brewing 
+
+## Step 5 brewing your beer
+
+brewing has 5 stages these are as flowed;
+
+1. Watery Malt
+2. Fermenting Malt
+3. Light Beer
+4. Beer
+5. Dark Beer
+
+To step the brewing punch the barrel.
+
+to get beer hit the barrel with a tankard. 
+
+
