@@ -1,7 +1,8 @@
 # Contents
 
-[Growing Hops](#growing-hops)
-[Growing Oats](#growing-oats)
+* [Growing Hops](#growing-hops)
+
+* [Growing Oats](#growing-oats)
 
 
 # Growing Hops
