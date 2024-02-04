@@ -39,7 +39,7 @@ Between the two fence ropes place **Growing Support rope**
 
 Under the **Growing Support rope** place 3 **Growing Rope**
 
-![step 4](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/02830dad-2094-41cc-bbfd-489136f39094)
+![step 4]{ width: 200px; }(https://github.com/xenurine-minetest/Beer_Test/assets/31538652/02830dad-2094-41cc-bbfd-489136f39094)
 
 ### Growing the Hops
 
@@ -47,7 +47,7 @@ Under the growing rope place the hops seeds onto the farm soil.
 
 ![step 5](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/6c091d40-3ecb-4b7f-af64-add3304d6f60)
 
-Wait for the hops to grow. to harvest just punch the crop with an empty hand. 
+Wait for the hops to grow. To harvest just punch the crop with an empty hand. 
 
 ![step 6](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/60255fd7-3d0e-4a26-b1c3-c6a8351f1543)
 
