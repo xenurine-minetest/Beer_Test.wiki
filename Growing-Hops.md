@@ -39,7 +39,7 @@ Between the two fence ropes place **Growing Support rope**
 
 Under the **Growing Support rope** place 3 **Growing Rope**
 
-![step 4]{ width: 200px; }(https://github.com/xenurine-minetest/Beer_Test/assets/31538652/02830dad-2094-41cc-bbfd-489136f39094)
+![step 4](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/02830dad-2094-41cc-bbfd-489136f39094)
 
 ### Growing the Hops
 
