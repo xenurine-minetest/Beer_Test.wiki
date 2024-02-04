@@ -1,3 +1,5 @@
+# Contents 
+
 # Growing Hops
 
 ## Finding The hops
@@ -50,4 +52,23 @@ Under the growing rope place the hops seeds onto the farm soil.
 Wait for the hops to grow. To harvest just punch the crop with an empty hand. 
 
 ![step 6](https://github.com/xenurine-minetest/Beer_Test/assets/31538652/60255fd7-3d0e-4a26-b1c3-c6a8351f1543)
+
+# Growing Oats
+
+## Finding Wild Oats
+
+Wild oats are very easy to find since they grow on grass.
+
+Wild oats grow in biomes which have grass such as forest or grass lands
+
+![](https://bitbucket.org/repo/jRgarM/images/4060785986-984373606-screenshot_20161018_003706.png)
+
+_An image which shows where wild oats grow_
+
+## Growing Oats
+
+Oats Grow like most other plants in Minetest. 
+
+Just Place the oat seeds on the farm soil. 
+
 
