@@ -1,7 +1,3 @@
-# Beer Test Wiki
-Welcome to the Beer_Test wiki
+Welcome to the Beer_Test wiki. 
 
-Click on one of the links below to discover more on that item 
-
-## Pages 
-
+We are planning on overhauling the mod, so this page is subject to change. 
