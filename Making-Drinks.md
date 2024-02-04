@@ -12,11 +12,7 @@ To make beer you need the following Things;
 
 ## Step 1 making the Wheat Trays
 
-Put the Empty Tray at the bottom center of the crafting grid, Then fill the top 2 rows with wheat this should require 6 wheat.
-
-![](https://bitbucket-assetroot.s3.amazonaws.com/repository/jRgarM/2255644001-craft-wheat.png?AWSAccessKeyId=ASIA6KOSE3BNPE7FAQ4A&Signature=YyQOQ3wrx6ZvIic%2BXK8PNnhlIhg%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEMn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIGA4UsxpbSpMa0Sfqu8O7Lot4%2FoaSJX0QK2D3iFSgpyUAiEAx1dp3vt%2FyuRXTeVronFOR3RSPojZ1yi8L29QU%2BAHJM8qsAIIkv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw5ODQ1MjUxMDExNDYiDH5ePVaTG3unNS5zGyqEAkaQGxzwxiO9LCsmBD8pHHgU8EHMIxdrhclxUcy%2FEddSHhlyG1FtDBIVtC7dGZDDeYiLUIR0X%2BkkA5z4f%2FsToA5RB5wVbxXmBUS7GWm7NYJe1qS2hHxsY2JXu8AjbOz33nKyc4yjnhJGZkdtsMQCE0yz8sU%2B9s9KI6ND2Tlt0zTH0wsAFA2tVmen27XB5fS5sf7lAXDEZ%2Bc6lqswifqBTlD%2FwBnpe5OmEoer5gACmtnaYB%2B4d7pZOXnEifVZgVwI9jnMpZMOtgnYAohB2qA2uvoOyaBawFB6wVbNTf3AmLgZKctE%2BIeBsurbjuBaED2SERVAVOpB4dSOw8QH3%2F9KipW99TFrMLvz%2Fq0GOp0Bf6a82oPabinkq5wUwYj6W2OmhjY44pTceC51VkJ%2FaQreEdDqtvwO4zAE1x1mOp4yDO98IkZDc4Z6G3LXFPnC09aTKJa%2BgFecMUaakQuwmxlBcSxz8IEjBHBfZgmaT7gJd6RsHgyMkrUjgtqtY55RlF3i7FcOFkKskqGECQtYV6Ef%2F9ZObHQI2Ekw1tmWjNEqbGR5oIeG2TOHYV5Q8g%3D%3D&Expires=1707067324)
-
-_The craft for wheat tray._
+Craft some Wheat Trays 
 
 When you have made 3 wheat trays place the blocks next to a water source (making sure its one block away form the water source).
 
